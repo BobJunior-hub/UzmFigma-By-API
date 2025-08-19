@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Uzum Market Clone</title>
+  <script src="main.js" defer></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <div class="flex-shrink-0 text-purple-600 font-bold text-xl">
+          Uzum Market
+        </div>
+        <div class="hidden md:flex flex-1 justify-center px-4">
+          <input type="text" placeholder="Izlash..." 
+                 class="w-full max-w-lg border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-purple-600">
+        </div>
+        <div class="flex items-center space-x-4">
+          <button class="text-sm hover:text-purple-600">Kirish</button>
+          <button class="text-sm hover:text-purple-600">Saralangan</button>
+          <button class="bg-purple-600 text-white px-3 py-1 rounded hover:bg-purple-700 text-sm">Savat</button>
+        </div>
+      </div>
+      <div class="mt-2 md:hidden">
+        <input type="text" placeholder="Izlash..." 
+               class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-purple-600">
+      </div>
+    </div>
+  </nav>
+
+  <section class="p-4">
+    <h2 class="text-2xl font-bold mb-4">Mahsulotlar</h2>
+        <div id="product-list" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+    </div>
+  </section>
+
+</body>
+</html>
